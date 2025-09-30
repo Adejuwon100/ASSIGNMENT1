@@ -5,38 +5,23 @@ function Projects() {
   const projectsData = [
     {
       id: 1,
-      title: "World Gallery Museum Website",
-      image: "/images/Musem2.jpg", // Fixed path with forward slash
-      link: "http://studentweb.cencol.ca/amoha808/Web%20Project/Project.html",
+      title: "NAIJA DELIGHTS RESTURANT",
+      image: "/images/bg1.jpg", // Fixed path with forward slash
+      link: "http://studentweb.cencol.ca/aabiol10/AACOMP213PROJECT/index.html",
       technologies: ["HTML5", "CSS3", "Responsive Design"],
-      description: "A dynamic museum website showcasing global cultures through artistic expression. Features an inclusive design that serves as a bridge between past and present, offering visitors an engaging platform to explore diverse art forms and cultural narratives.",
+      description: " A responsive website for Naija Delights Restaurant, showcasing Nigerian cuisine and culture. Designed with a focus on accessibility and user experience, the site features a dynamic gallery and cultural exhibition sections.",
       role: "Full-Stack Developer",
-      outcome: "Successfully created an accessible, responsive museum website that promotes cultural dialogue and artistic appreciation. Implemented sustainable design principles and ensured cross-browser compatibility.",
+      outcome: "Successfully launched a fully responsive restaurant website that highlights Nigerian culture and cuisine, enhancing user engagement and accessibility across devices.",
       features: [
-        "Responsive gallery layout",
-        "Cultural exhibition showcase", 
-        "Accessibility-focused design",
-        "Cross-platform compatibility"
+        "Responsive design for all devices",
+        "Dynamic image gallery",
+        "Cultural exhibition section",
+        "User-friendly navigation"
       ]
     },
+    
     {
       id: 2,
-      title: "Modern Barber Shop Website",
-      image: "/images/GracefulLogo.jpg", 
-      link: "http://studentweb.cencol.ca/amoha808/BarberWeb01/index.html",
-      technologies: ["HTML5", "CSS3", "JavaScript", "DOM Manipulation"],
-      description: "A contemporary barber shop website featuring interactive elements and smooth user experience. Built with vanilla JavaScript to handle dynamic content and user interactions.",
-      role: "Frontend Developer",
-      outcome: "Delivered a fully functional business website with interactive features, improving user engagement and providing an intuitive booking interface.",
-      features: [
-        "Interactive service menu",
-        "Dynamic content loading",
-        "Mobile-responsive design", 
-        "Smooth animations and transitions"
-      ]
-    },
-    {
-      id: 3,
       title: "Student Performance Tracker - Windows GUI",
       image: "/images/GUI3.png", // Fixed path
       link: null, // No web link since it's a desktop app

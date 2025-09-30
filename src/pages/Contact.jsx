@@ -114,8 +114,8 @@ ${form.firstName}`
                     <div className="contact-info">
                       <h4>Email</h4>
                       <p>
-                        <a href="mailto:m.abdul2224@gmail.com">
-                          m.abdul2224@gmail.com
+                        <a href="mailto:abiolaadejuwon12@gmail.com">
+                          abiolaadejuwon12@gmail.com
                         </a>
                       </p>
                     </div>
@@ -126,8 +126,8 @@ ${form.firstName}`
                     <div className="contact-info">
                       <h4>Phone</h4>
                       <p>
-                        <a href="tel:+16477727448">
-                          647-772-7448
+                        <a href="tel:+14376076994">
+                          +1 (437) 607-6994
                         </a>
                       </p>
                     </div>
@@ -145,7 +145,7 @@ ${form.firstName}`
                     <div className="contact-icon">⏰</div>
                     <div className="contact-info">
                       <h4>Response Time</h4>
-                      <p>Within 24 hours</p>
+                      <p>Within 24-48 hours</p>
                     </div>
                   </div>
                 </div>
@@ -166,7 +166,7 @@ ${form.firstName}`
                 <div className="direct-contact">
                   <h4>Quick Contact</h4>
                   <a 
-                    href="mailto:m.abdul2224@gmail.com?subject=Portfolio Inquiry&body=Hello Abdurehman,%0D%0A%0D%0AI'm interested in discussing a project with you.%0D%0A%0D%0ABest regards"
+                    href="mailto:abiolaadejuwon@gmail.com?subject=Portfolio Inquiry&body=Hello Adejuwon,%0D%0A%0D%0AI'm interested in discussing a project with you.%0D%0A%0D%0ABest regards"
                     className="btn btn-primary"
                     style={{ display: 'block', textAlign: 'center', marginTop: '15px' }}
                   >

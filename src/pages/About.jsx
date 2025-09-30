@@ -10,22 +10,18 @@ function About() {
           <div className="about-content">
             <div className="about-image-container">
               <img 
-                src="/images/Me.jpg" 
-                alt="Abdurehman Mohammed" 
+                src="/images/Me.jpeg" 
+                alt="Abiola Adejuwon" 
                 className="profile-image"
               />
             </div>
             <div className="about-text">
-              <h1 className="about-title">Abdurehman Mohammed</h1>
-              <h2 className="about-subtitle">Web Developer & Student</h2>
+              <h1 className="about-title">Abiola Adejuwon</h1>
+              <h2 className="about-subtitle">Software Engineer & Student</h2>
               
               <div className="about-description">
                 <p>
-                  I am a passionate beginner web developer with a strong enthusiasm for 
-                  creating interactive and user-friendly websites. My journey in web 
-                  development started with a curiosity about how digital experiences 
-                  are crafted, and it has grown into a dedicated pursuit of excellence 
-                  in modern web technologies.
+                  Passionate about building efficient and scalable web applications,
                 </p>
                 
                 <p>

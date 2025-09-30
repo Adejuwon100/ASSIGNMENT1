@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="footer-container">
         <div className="footer-content">
           <div className="footer-section">
-            <h4>Abdurehman Mohammed</h4>
+            <h4>Abiola Adejuwon</h4>
             <p>Web Developer & Student</p>
             <p>Creating innovative web solutions</p>
           </div>
@@ -23,14 +23,14 @@ export default function Footer() {
           
           <div className="footer-section">
             <h4>Contact Info</h4>
-            <p>📧 m.abdul2224@gmail.com</p>
-            <p>📱 647-772-7448</p>
+            <p>📧 abiolaadejuwon12@gmail.com</p>
+            <p>📱 437-607-6994</p>
             <p>🌍 Toronto, ON</p>
           </div>
         </div>
         
         <div className="footer-bottom">
-          <p>&copy; 2025 Abdurehman Mohammed. All rights reserved.</p>
+          <p>&copy; 2025 Abiola Adejuwon. All rights reserved.</p>
           <p>Built with React.js</p>
         </div>
       </div>

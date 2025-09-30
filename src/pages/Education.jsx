@@ -6,8 +6,8 @@ function Education() {
     {
       id: 1,
       institution: "Centennial College",
-      degree: "Software Engineering Technology - Co-op",
-      dates: "2024 - Present",
+      degree: "Software Engineering Technician",
+      dates: " Jan 2025 - Present",
       year: "Current",
       status: "In Progress",
       location: "Toronto, Ontario, Canada",
@@ -27,50 +27,44 @@ function Education() {
     },
     {
       id: 2,
-      institution: "Monsignor Fraser College",
-      degree: "Ontario Secondary School Diploma (OSSD)",
+      institution: "IBT College",
+      degree: "Personal Support Worker (PSW)",
       dates: "2023 - 2024",
       year: "2024",
       status: "Completed",
       location: "Toronto, Ontario, Canada",
-      description: "Completed final year of secondary education in Canada, focusing on English and Mathematics to meet university entrance requirements and strengthen academic foundation.",
+      description: "Completed intensive training in personal support, patient care, and healthcare practices. Gained practical experience through clinical placements in various healthcare settings.",
       relevantCourses: [
-        "English Grade 11",
-        "English Grade 12", 
-        "Ontario Literacy Course (OLC)",
-        "Mathematics Grade 11",
-        "Mathematics Grade 12"
+        "Anatomy and Physiology",
+        "Patient Care Techniques",
+        "Infection Control",
+        "Communication in Healthcare",
+        "Mental Health Support"
       ],
       achievements: [
-        "Successfully completed OSSD requirements",
-        "Strengthened English language proficiency",
-        "Developed strong mathematical foundation",
-        "Smooth transition to Canadian education system"
+        "Successfully completed clinical placements",
+        "Developed strong patient care skills",
+        "Certified as a Personal Support Worker (PSW)"
       ]
     },
     {
       id: 3,
-      institution: "Ethiopian International School",
-      degree: "International Secondary Education",
-      dates: "2005 - 2021",
-      year: "2021",
+      institution: "University Of Ilorin",
+      degree: "Bachelor of Science in Agriculture",
+      dates: "2014 - 2019",
+      year: "2019",
       status: "Completed",
-      location: "Saudi Arabia",
-      description: "Completed 14 years of comprehensive international education providing strong academic foundation in multiple subjects. Developed critical thinking skills and global perspective through diverse curriculum.",
+      location: "Ilorin, Nigeria",
+      description: "Studied various aspects of agriculture including crop production, soil science, and agricultural economics. Gained practical experience through fieldwork and research projects.",
       relevantCourses: [
-        "Mathematics",
-        "Science and Physics",
-        "English Language",
-        "Computer Studies",
-        "Social Studies",
-        "International Curriculum"
+        "Crop Production",
+        "Soil Science",
+        "Agricultural Economics",
       ],
       achievements: [
-        "14 years of consistent academic progress",
-        "Strong foundation in mathematics and sciences",
-        "Multilingual communication skills",
-        "International educational perspective",
-        "Leadership roles in school activities"
+        "Graduated with Second Class Upper Division",
+        "Conducted research on sustainable farming practices",
+        "Active member of the Agricultural Students Association"
       ]
     }
   ];
@@ -78,15 +72,15 @@ function Education() {
   const certifications = [
     
     {
-      name: "JavaScript ",
-      issuer: "Coursera",
-      date: "2025",
-      status: "Completed"
+      name: "Certified Personal Support Worker (PSW)",
+      issuer: "IBT College",
+      date: "2024",
+      status: "Certified"
     },
     {
       name: "HTML & CSS for Beginners",
-      issuer: "Ethiopian International School",
-      date: "2021",
+      issuer: "Cousera",
+      date: "2024",
       status: "Completed"
     }
   ];
@@ -193,20 +187,22 @@ function Education() {
           <div className="highlights-grid">
             <div className="highlight-card">
               <div className="highlight-icon">🌍</div>
-              <h4>International Foundation</h4>
-              <p>14 years of comprehensive international education providing global perspective and strong academic fundamentals</p>
+              <h4>UNILORIN</h4>
+              <p>Earned a B.Sc. in Agriculture, graduating with Second Class Upper Division</p>
+              <p>Gained a solid foundation in agricultural sciences and research methodologies</p>
             </div>
             
             <div className="highlight-card">
               <div className="highlight-icon">🇨🇦</div>
-              <h4>Canadian Transition</h4>
-              <p>Successfully completed OSSD requirements at Monsignor Fraser College, mastering English and Mathematics</p>
+              <h4>Canadian PSW Certificate</h4>
+              <p>Completed rigorous training at IBT College to become a certified Personal Support Worker (PSW)</p>
+              <p>Acquired practical healthcare skills through clinical placements in diverse settings</p>
             </div>
             
             <div className="highlight-card">
               <div className="highlight-icon">💻</div>
               <h4>Technology Focus</h4>
-              <p>Currently pursuing Software Engineering Technology at Centennial College with hands-on development experience</p>
+              <p>Currently pursuing Software Engineering Technician at Centennial College with hands-on development experience</p>
             </div>
             
             <div className="highlight-card">

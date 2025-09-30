@@ -17,9 +17,8 @@ function Home() {
             <div className="mission-statement">
               <h2>My Mission</h2>
               <p>
-                To create innovative web solutions that make a difference. I'm passionate about 
-                developing user-friendly applications that solve real-world problems and deliver 
-                exceptional user experiences.
+                To leverage my skills in web development to create impactful digital
+                experiences that solve real-world problems and enhance user engagement.
               </p>
             </div>
 

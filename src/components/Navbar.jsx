@@ -6,11 +6,11 @@ import { NavLink } from 'react-router-dom'
 function Logo() {
   return (
     <div className="logo">
-      <svg width="45" height="45" viewBox="0 0 100 100" aria-label="Abdurehman Mohammed Logo">
+      <svg width="45" height="45" viewBox="0 0 100 100" aria-label="Abiola Adejuwon Logo">
         <defs>
           <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#667eea" />
-            <stop offset="100%" stopColor="#764ba2" />
+            <stop offset="0%" stopColor="#3557ecff" />
+            <stop offset="100%" stopColor="#340f5aff" />
           </linearGradient>
         </defs>
         <polygon 
@@ -31,7 +31,7 @@ function Logo() {
           AM
         </text>
       </svg>
-      <span className="brand">Abdurehman</span>
+      <span className="brand">Adejuwon</span>
     </div>
   )
 }
